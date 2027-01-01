@@ -4,13 +4,13 @@
 #
 #    make lock
 #
-boto3==1.44.0 \
-    --hash=sha256:5d311d2988ae560f83e5fb8a284cb57b48e2c8d444ecb78a6d6752ae1740e04a \
-    --hash=sha256:ae3009db1294fd4ca2e30d9592ead8ab56f0e270bcad0b95e555f03f7875716d
+boto3==1.45.9 \
+    --hash=sha256:01ab4eed3d280e3904c042db9e031f4cb40bfdd0d3d949bb8b69f454300dbef8 \
+    --hash=sha256:e812ebc9814cf9c651d0af598aca8e0ea391a1f6318e798e7deb37d895b8f25a
     # via -r requirements.in
-botocore==1.44.0 \
-    --hash=sha256:224efbd3ee978856da460585533ebf1b97831960e575857ca2424f33e554917b \
-    --hash=sha256:9055745fc16400377ac7e825ac63b8f77af17305e1c77c9a5519a648d7b2e87c
+botocore==1.45.11 \
+    --hash=sha256:1e685641174232f8602a3fef9154b9de1fed3c1068c0cae403449f836f46a2ea \
+    --hash=sha256:43607ae241b05d5e1b71898ab635a921b42a09bdd91f0406389d4395ed552475
     # via
     #   boto3
     #   s3transfer
